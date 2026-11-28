@@ -1,0 +1,298 @@
+.prices-container {
+  width: 100vw;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+}
+
+.prices-money {
+  width: 300px;
+  z-index: -1;
+  position: absolute;
+  background: radial-gradient(
+      circle,
+      #36CFC0 0%,
+      #0072677c 30%,
+      transparent 50%
+  );
+}
+
+.prices-subcontainer {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 4%;
+}
+
+.prices-title {
+  width: 35%;    
+  background: linear-gradient(
+      110deg,
+      #36CFC0 0%,
+      #007266 50%,
+      #36CFC0 100%
+  );
+
+  background-size: 200% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter:
+      drop-shadow(0 0 8px rgba(54, 207, 192, 0.3))
+      drop-shadow(0 0 20px rgba(0, 114, 102, 0.2));
+
+  font-family: "CGB";
+  font-size: 2.6rem;
+  text-align: center;
+  margin-bottom: 1%;
+  margin-top: 13%;
+}
+
+.prices-description {
+  width: 25%;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+
+.prices-offers {
+  width: 60%;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 24px;
+}
+
+.price-card {
+  position: relative;
+  width: 33%;
+  min-height: 570px;
+  padding: 38px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  border-radius: 18px;
+  background:
+    radial-gradient(ellipse at 10% 0%, rgba(54, 207, 192, 0.05), transparent 50%),
+    linear-gradient(145deg, #101A18, #080D0C 75%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.25);
+  transition: transform 0.35s ease, border-color 0.35s ease;
+}
+
+.price-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(54, 207, 192, 0.35);
+}
+
+.price-card::before {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  top: -130px;
+  right: -100px;
+  border-radius: 50%;
+  background: rgba(54, 207, 192, 0.1);
+  filter: blur(10px);
+  pointer-events: none;
+}
+
+.standart-offer {
+  border-color: rgba(54, 207, 192, 0.45);
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(54, 207, 192, 0.2), transparent 60%),
+    linear-gradient(145deg, #122723, #08110F 75%);
+  box-shadow:
+    0 20px 80px rgba(0, 114, 102, 0.13),
+    inset 0 0 35px rgba(54, 207, 192, 0.035);
+  transform: translateY(-12px);
+}
+
+.standart-offer:hover {
+  transform: translateY(-20px);
+}
+
+.price-card-top {
+  position: relative;
+  margin-bottom: 35px;
+}
+
+.price-plan {
+  color: #65CFC1;
+  font-family: "CGB";
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+}
+
+.price-name {
+  color: white;
+  font-family: "CGB";
+  font-size: 2.2rem;
+  margin: 22px 0 12px;
+}
+
+.price-card-description {
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 260px;
+}
+
+.price-features-block {
+  position: relative;
+  flex: 1;
+  padding: 25px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.features-heading {
+  display: block;
+  color: rgba(255, 255, 255, 0.42);
+  font-family: "CGB";
+  font-size: 0.72rem;
+  letter-spacing: 1.5px;
+  margin-bottom: 25px;
+}
+
+.price-features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.price-features li {
+  position: relative;
+  padding-left: 28px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+.price-features li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #55CFC0;
+  font-size: 1rem;
+}
+
+.price-bottom {
+  position: relative;
+  padding-top: 25px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.price-value {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  margin-bottom: 25px;
+}
+
+.price-amount {
+  color: white;
+  font-family: "CGB";
+  font-size: 3.5rem;
+  letter-spacing: -2px;
+}
+
+.price-period {
+  color: rgba(255, 255, 255, 0.48);
+  font-size: 0.95rem;
+}
+
+.price-button {
+  width: 100%;
+  padding: 17px;
+  border: 1px solid rgba(54, 207, 192, 0.35);
+  border-radius: 9px;
+  background: rgba(54, 207, 192, 0.08);
+  color: #9AE5DA;
+  font-family: "CGB";
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.price-button:hover {
+  background: rgba(54, 207, 192, 0.18);
+  border-color: #36CFC0;
+  box-shadow: 0 0 25px rgba(54, 207, 192, 0.1);
+}
+
+.featured-button {
+  color: #03110F;
+  background: linear-gradient(110deg, #54DCCB, #078778);
+  border: none;
+  box-shadow: 0 8px 25px rgba(0, 114, 102, 0.2);
+}
+
+.featured-button:hover {
+  background: linear-gradient(110deg, #76E9DA, #159D8D);
+  box-shadow: 0 8px 35px rgba(54, 207, 192, 0.25);
+}
+
+.popular-badge {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  padding: 9px 15px;
+  border-radius: 0 0 8px 8px;
+  background: linear-gradient(110deg, #54DCCB, #078778);
+  color: #03110F;
+  font-family: "CGB";
+  font-size: 0.65rem;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 1000px) {
+  .prices-offers {
+    width: 90%;
+    gap: 16px;
+  }
+
+  .price-card {
+    padding: 30px 22px;
+  }
+
+  .price-name {
+    font-size: 1.8rem;
+  }
+
+  .price-features li {
+    font-size: 0.88rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .prices-offers {
+    width: 85%;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .price-card {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .standart-offer {
+    transform: none;
+  }
+
+  .standart-offer:hover {
+    transform: translateY(-8px);
+  }
+}

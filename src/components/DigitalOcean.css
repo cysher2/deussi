@@ -1,0 +1,132 @@
+.digital-ocean {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  isolation: isolate;
+  background: #030504;
+  pointer-events: none;
+  z-index: -99;
+}
+
+.ambient-glow {
+  position: absolute;
+  width: 700px;
+  height: 400px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: #36cfc0;
+  filter: blur(180px);
+  opacity: 0.025;
+}
+
+.wave-field {
+  position: absolute;
+  width: 125%;
+  height: 100%;
+  left: -12.5%;
+  top: 0;
+}
+
+.wave {
+  fill: none;
+  stroke: url(#wave-gradient);
+  stroke-width: 0.65;
+  stroke-linecap: round;
+}
+
+.wave-one {
+  opacity: 0.45;
+  animation: wave-motion-one 30s ease-in-out infinite alternate;
+}
+
+.wave-two {
+  opacity: 0.25;
+  animation: wave-motion-two 38s ease-in-out infinite alternate;
+}
+
+.wave-three {
+  opacity: 0.2;
+  animation: wave-motion-three 34s ease-in-out infinite alternate;
+}
+
+.binary-field {
+  position: absolute;
+  inset: -5%;
+}
+
+.binary-particle {
+  position: absolute;
+  color: #36cfc0;
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-weight: 400;
+  opacity: 0;
+  animation: binary-drift linear infinite;
+  text-shadow: 0 0 8px rgba(54, 207, 192, 0.2);
+}
+
+.background-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at center,
+    transparent 20%,
+    rgba(0, 0, 0, 0.35) 75%,
+    #000 100%
+  );
+}
+
+@keyframes wave-motion-one {
+  from {
+    transform: translate(-25px, -8px);
+  }
+  to {
+    transform: translate(25px, 8px);
+  }
+}
+
+@keyframes wave-motion-two {
+  from {
+    transform: translate(20px, 10px);
+  }
+  to {
+    transform: translate(-20px, -10px);
+  }
+}
+
+@keyframes wave-motion-three {
+  from {
+    transform: translate(-15px, 5px);
+  }
+  to {
+    transform: translate(15px, -5px);
+  }
+}
+
+@keyframes binary-drift {
+  0% {
+    transform: translateY(45px);
+    opacity: 0;
+  }
+  20% {
+    opacity: var(--particle-opacity);
+  }
+  80% {
+    opacity: var(--particle-opacity);
+  }
+  100% {
+    transform: translateY(-65px);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wave,
+  .binary-particle {
+    animation: none;
+  }
+
+  .binary-particle {
+    opacity: var(--particle-opacity);
+  }
+}

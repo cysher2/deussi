@@ -1,0 +1,90 @@
+.header-container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    position: fixed;
+    background-color: black;
+    z-index: 2;
+}
+
+.header-subcontainer {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25%;
+    box-sizing: border-box;
+}
+
+.separator {
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.1);
+    height: 0.5px;
+}
+
+.header-starter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 15%;
+}
+
+.header-links {
+    width: 33%;    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-link {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.9rem;
+}
+
+.header-icon-tg {
+    width: 24px;
+    height: 24px;
+    padding: 8px;
+}
+
+.header-icon-tg:hover {
+    background: rgba(255, 255, 255, 0.1);
+    cursor: pointer;
+    border-radius: 12px;
+}
+
+.header-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.header-icon {
+    width: 22px;
+    height: 22px;
+    padding: 10px;
+    background: radial-gradient(
+        circle,
+        rgba(104, 255, 80, 0.35) 0%,
+        rgba(33, 255, 66, 0.1) 30%,
+        transparent 50%
+    );
+}
+
+.logo-title {
+    font-family: "CGB";
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.heander-starter-btn {
+    color: white;
+    font-size: 1rem;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
